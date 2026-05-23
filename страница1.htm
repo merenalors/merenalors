@@ -1,0 +1,58 @@
+<html>
+<head>
+<title>Мой сайт</title>
+<style>
+#main{
+color: white;
+width: 710px;
+margin: 0px auto;
+border: 5px solid black;
+}
+#header{
+display: flex;
+align-items: center;
+justify-content: center;
+height: 120px;
+border-bottom: 5px solid black
+}
+#photo{
+width: 450px;
+height: 500px;
+float: left;
+border-right: 5px solid black;
+}
+#text{
+display: flex;
+align-items: flex-end;
+width: 255px;
+height: 500px;
+float: right;
+text-indent: 20px;
+}
+#footer{
+display: flex;
+align-items: center;
+justify-content: center;
+height: 25px;
+clear: both;
+border-top: 5px solid black;
+}
+#text, #photo{background: #222222}
+#header, #footer{background: #FF7777}
+img{
+object-fit: cover;
+object-position: center;
+width: 100%;
+height: 100%;}
+</style>
+</head>
+
+<body>
+<div id = "main">
+  <div id = "header"><h1>Здравствуйте</h1></div>
+ <div id = "photo"><img src="photo1.jpeg"></div>
+  <div id = "text"><h3>Учебник информатики</h3></div>
+  <div id = "footer"><p>связаться по <a href="o.parafeinik@gmail.com">почте</a> или в <a href="t.me/mrnlrs">телеграмм</a></p></div>
+</div>
+</body>
+</html>
